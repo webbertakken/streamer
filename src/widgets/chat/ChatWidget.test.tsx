@@ -1,8 +1,8 @@
 import { render, screen, cleanup } from '@testing-library/react'
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { useOverlayStore } from '../../stores/overlay'
-import { pushChatMessage, messages } from './chat-state'
 import type { ChatMessage } from './chat-state'
+import { pushChatMessage, messages } from './chat-state'
 
 // jsdom does not implement scrollTo
 Element.prototype.scrollTo = vi.fn()
