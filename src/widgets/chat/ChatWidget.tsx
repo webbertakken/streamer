@@ -6,8 +6,8 @@ import { getBadgeUrl } from '../../twitch/badges'
 import { sendChatMessage, defaultColourForUsername } from '../../twitch/irc'
 import type { WidgetInstanceProps } from '../registry'
 import { Widget, useContentAlign, contentAlignClass } from '../Widget'
-import { messages, listeners, messageOpacity } from './chat-state'
 import type { ChatEmote } from './chat-state'
+import { messages, listeners, messageOpacity } from './chat-state'
 
 // ---------------------------------------------------------------------------
 // Config

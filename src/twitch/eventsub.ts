@@ -1,6 +1,6 @@
 import { invoke } from '@tauri-apps/api/core'
-import { publish } from '../events/bus'
 import type { ChannelEventType } from '../events/bus'
+import { publish } from '../events/bus'
 import { useTwitchStore } from '../stores/twitch'
 
 const EVENTSUB_URL = 'wss://eventsub.wss.twitch.tv/ws'
