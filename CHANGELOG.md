@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.9.4](https://github.com/webbertakken/streamer/compare/v0.9.3...v0.9.4) (2026-12-07)
+
+
+### Maintenance
+
+* **deps:** lock file maintenance ([#71](https://github.com/webbertakken/streamer/issues/71)) ([8005036](https://github.com/webbertakken/streamer/commit/80050362ee956bcbce87e4699a89166ab9d7274e))
+* **deps:** lock file maintenance ([#74](https://github.com/webbertakken/streamer/issues/74)) ([78c6649](https://github.com/webbertakken/streamer/commit/78c6649e67ba50943e603b429be57484b48dc4bf))
+* **deps:** update all non-major dependencies ([#70](https://github.com/webbertakken/streamer/issues/70)) ([7973dc2](https://github.com/webbertakken/streamer/commit/7973dc2792c350973065c60bb82d64487e69afe6))
+
 ## [0.9.3](https://github.com/webbertakken/streamer/compare/v0.9.2...v0.9.3) (2026-11-23)
 
 
