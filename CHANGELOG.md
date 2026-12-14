@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.9.4](https://github.com/webbertakken/streamer/compare/v0.9.3...v0.9.4) (2026-12-14)
+
+
+### Maintenance
+
+* **deps:** lock file maintenance ([#71](https://github.com/webbertakken/streamer/issues/71)) ([8005036](https://github.com/webbertakken/streamer/commit/80050362ee956bcbce87e4699a89166ab9d7274e))
+* **deps:** lock file maintenance ([#74](https://github.com/webbertakken/streamer/issues/74)) ([78c6649](https://github.com/webbertakken/streamer/commit/78c6649e67ba50943e603b429be57484b48dc4bf))
+* **deps:** lock file maintenance ([#77](https://github.com/webbertakken/streamer/issues/77)) ([5f3f418](https://github.com/webbertakken/streamer/commit/5f3f418f33dad1f2799c8a8e8ae33974f82bc60c))
+* **deps:** lock file maintenance ([#78](https://github.com/webbertakken/streamer/issues/78)) ([a9072a9](https://github.com/webbertakken/streamer/commit/a9072a9f99c4fb8855bb4a0a8a4dcedd76828892))
+* **deps:** update all non-major dependencies ([#70](https://github.com/webbertakken/streamer/issues/70)) ([7973dc2](https://github.com/webbertakken/streamer/commit/7973dc2792c350973065c60bb82d64487e69afe6))
+* **deps:** update dependency eslint-plugin-unicorn to v81 ([#76](https://github.com/webbertakken/streamer/issues/76)) ([e3a7730](https://github.com/webbertakken/streamer/commit/e3a7730378776bb57bb56cbe74bb3b4336ca6ba3))
+* **deps:** update rust crate serde_json to v1.0.157 [security] ([#75](https://github.com/webbertakken/streamer/issues/75)) ([9ed006c](https://github.com/webbertakken/streamer/commit/9ed006cf896a395e2548c80a66b789c8655ae656))
+
 ## [0.9.3](https://github.com/webbertakken/streamer/compare/v0.9.2...v0.9.3) (2026-11-23)
 
 
