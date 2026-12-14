@@ -1679,8 +1679,8 @@ __metadata:
   linkType: hard
 
 "eslint-plugin-unicorn@npm:^81.0.0":
-  version: 81.0.0
-  resolution: "eslint-plugin-unicorn@npm:81.0.0"
+  version: 81.0.1
+  resolution: "eslint-plugin-unicorn@npm:81.0.1"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.10.1"
     "@eslint/css-tree": "npm:^4.1.1"
@@ -1711,7 +1711,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10/724677dc560d9f1e99c05cfd69c8d545605e0e0a237c66f21bcb158599f4367e525cfa6df652076c060b77e86265398027468c1ae20438f8aa0556a0c958f7ca
+  checksum: 10/f71c9af21f7bf86e1ec5677458e09a0aa77e5f583d8a13a886ac2f58b53643c5df85a3a39e96697bd86f03d87803c5872b44b2bb3f6c7b2dae7b80193b345abe
   languageName: node
   linkType: hard
 
