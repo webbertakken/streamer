@@ -29,7 +29,7 @@ jobs:
             echo 'Removing the runner-provided yarn classic so corepack can own the yarn shim'
             npm uninstall --global yarn
           fi
-          npm install --global corepack
+          npm install --global corepack@0.37.0
           corepack enable
           corepack install
 
@@ -104,7 +104,7 @@ jobs:
             echo 'Removing the runner-provided yarn classic so corepack can own the yarn shim'
             npm uninstall --global yarn
           fi
-          npm install --global corepack
+          npm install --global corepack@0.37.0
           corepack enable
           corepack install
 
