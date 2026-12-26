@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.5](https://github.com/webbertakken/streamer/compare/v0.9.4...v0.9.5) (2026-12-26)
+
+
+### Maintenance
+
+* check PR titles on pull_request ([#81](https://github.com/webbertakken/streamer/issues/81)) ([54a8710](https://github.com/webbertakken/streamer/commit/54a8710e4ed1e2a551da0261e00a45b1567c3712))
+
 ## [0.9.4](https://github.com/webbertakken/streamer/compare/v0.9.3...v0.9.4) (2026-12-25)
 
 
