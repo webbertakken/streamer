@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.9.6](https://github.com/webbertakken/streamer/compare/v0.9.5...v0.9.6) (2026-12-31)
+
+
+### Bug fixes
+
+* bump minimatch to 11.0.30 ([#87](https://github.com/webbertakken/streamer/issues/87)) ([7c341c3](https://github.com/webbertakken/streamer/commit/7c341c3f0755c93452715e20f31701300f054470))
+* **deps:** drop vulnerable memoffset 0.5.6 ([#88](https://github.com/webbertakken/streamer/issues/88)) ([3cfd678](https://github.com/webbertakken/streamer/commit/3cfd6787b47bbbe9216bcf25338dd70af14d969e))
+
+
+### Maintenance
+
+* **deps:** bump tar to 8.2.3 ([#86](https://github.com/webbertakken/streamer/issues/86)) ([20f5b4a](https://github.com/webbertakken/streamer/commit/20f5b4a4c840f35a073e214c03d85f24b8100553))
+* **deps:** lock file maintenance ([#84](https://github.com/webbertakken/streamer/issues/84)) ([033664b](https://github.com/webbertakken/streamer/commit/033664b5bf44bb5623a95ad87b547303ad973b8d))
+* Update all non-major dependencies ([#83](https://github.com/webbertakken/streamer/issues/83)) ([1642035](https://github.com/webbertakken/streamer/commit/1642035350701eb61e7cfcc85fb10555f4232994))
+
 ## [0.9.5](https://github.com/webbertakken/streamer/compare/v0.9.4...v0.9.5) (2026-12-26)
 
 
